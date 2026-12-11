@@ -53,6 +53,8 @@ class Rational {
         return *this / Rational(rhs);
     }
     Rational inverse();
+    const int64_t& get_den() const;
+    const int64_t& get_num() const;
     friend Rational reduce(const Rational& x);
     friend std::ostream& operator<<(std::ostream& os, const Rational& a);
 };

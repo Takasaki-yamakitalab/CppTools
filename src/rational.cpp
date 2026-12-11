@@ -59,6 +59,8 @@ Rational& Rational::operator/=(const Rational& rhs) {
 }
 Rational::operator double() const { return (double)num / (double)den; }
 
+const int64_t& Rational::get_den() const { return this->den; }
+const int64_t& Rational::get_num() const { return this->num; }
 Rational Rational::inverse() { return Rational(den, num); }
 std::ostream& operator<<(std::ostream& os, const Rational& a) {
     if (a.den == 1) return os << a.num;
